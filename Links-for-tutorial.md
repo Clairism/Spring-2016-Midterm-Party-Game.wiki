@@ -17,3 +17,5 @@
 ##Mad Lib Examples:
 
 [Made by Dan](http://www.htmlgoodies.com/JSBook/madlib.html)
+
+[Tons of Examples in HTML5](http://www.aharrisbooks.net/h5g/overview.html)
