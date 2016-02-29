@@ -13,3 +13,7 @@
 [Create User Accounts registration on website](https://www.quora.com/How-do-I-set-up-a-website-with-user-accounts-registration-and-login)
 
 [Tutorial for Making Simple Registration System](http://tutorialzine.com/2013/08/simple-registration-system-php-mysql/)
+
+##Mad Lib Examples:
+
+[Made by Dan](http://www.htmlgoodies.com/JSBook/madlib.html)
