@@ -1,4 +1,4 @@
-# Links found useful for web developing:
+## Links found useful for web developing:
 
 [Camera Control with HTML 5](https://davidwalsh.name/browser-camera)
 
@@ -7,6 +7,6 @@
 [File Upload](http://commons.apache.org/proper/commons-fileupload/)
 
 
-Links maybe useful:
+##Links maybe useful:
 
 [Create User Accounts registration on website](https://www.quora.com/How-do-I-set-up-a-website-with-user-accounts-registration-and-login)
